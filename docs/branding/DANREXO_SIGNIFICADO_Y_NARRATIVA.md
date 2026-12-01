@@ -7,6 +7,10 @@
 
 **DANREXO**: **D**efensa de **A**gentes, **N**eutralización de **R**iesgos y **E**jecución e**X**plicable con **O**bservabilidad.
 
+**DANREXO (English):** **D**efense of **A**gents, **N**eutralization of **R**isks and **E**xecution e**X**plained through **O**bservability.
+
+La versión en inglés fue adoptada por la Dirección de MasterTech el 30/11/2026 y es, igual que la española, un retroacrónimo de misión y posicionamiento; no es certificación ni afirma capacidades disponibles en producción.
+
 | Letra | Concepto | Interpretación operativa propuesta | Estado de verificación |
 |---|---|---|---|
 | D | Defensa | Proteger límites de confianza y datos sensibles | Solo controles parciales de laboratorio |
@@ -34,5 +38,5 @@ La **X** es deliberadamente gráfica y corresponde a la X interior de *eXplicabl
 - No anunciar *neutralización de amenazas*, *bloqueo garantizado*, *cero fugas*, *cumplimiento normativo* o *verificación productiva* como hechos mientras SEC-001…SEC-008 no estén aceptados.
 - Para demostraciones, añadir **LAB / DATOS SINTÉTICOS / NO PRODUCCIÓN**.
 - Diferenciar investigación, código integrado, ejecución de CI, pruebas reproducibles y capacidades reales del sistema.
-- Traducción sugerida para el mensaje (no acrónimo oficial en inglés): **Control agent actions. Protect information. Verify outcomes.**
+- Traducción sugerida para el mensaje: **Control agent actions. Protect information. Verify outcomes.** El acrónimo en inglés vigente es el indicado arriba (adoptado el 30/11/2026).
 - La adopción de identidad visual, dominio, repositorio renombrado y comunicación comercial masiva permanece condicionada a la revisión jurídica y tecnológica del issue #54.

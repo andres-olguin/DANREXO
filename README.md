@@ -2,6 +2,8 @@
 
 **D**efensa de **A**gentes, **N**eutralización de **R**iesgos y **E**jecución e**X**plicable con **O**bservabilidad.
 
+*English:* **D**efense of **A**gents, **N**eutralization of **R**isks and **E**xecution e**X**plained through **O**bservability.
+
 > **Controlar lo que los agentes pueden hacer, proteger lo que procesan y comprobar lo que realmente hicieron.**
 >
 > La expansión DANREXO es una **declaración de misión y posicionamiento**, no una certificación ni la afirmación de que estas capacidades ya funcionen en producción. La palabra **eXplicable** resalta la X de forma deliberada. Ver [fundamento de identidad](docs/branding/DANREXO_SIGNIFICADO_Y_NARRATIVA.md).
