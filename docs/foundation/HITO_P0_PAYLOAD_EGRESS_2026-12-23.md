@@ -2,7 +2,7 @@
 
 **Fecha:** 23/12/2026  
 **Alcance:** experimento de ingeniería en `backend/dlp/egress_payload.py`, pruebas `tests/test_egress_payload.py`.  
-**Estado:** listo para revisión/CI de PR; no es control de seguridad productivo y no modifica los endpoints.  
+**Estado verificado:** integrado en `main` mediante [PR #72](https://github.com/andres-olguin/DANREXO/pull/72) (merge `4b65ba5018ee5d5951e68512b7a400c0723df8e1`); **no** es control de seguridad productivo y no modifica los endpoints.  
 **Issues:** [#9 — DLP pre-egress](https://github.com/andres-olguin/DANREXO/issues/9), [#7 — identidad y tenant](https://github.com/andres-olguin/DANREXO/issues/7), [#8 — auditoría minimizada](https://github.com/andres-olguin/DANREXO/issues/8), [#55 — pruebas sandbox de Benjamín](https://github.com/andres-olguin/DANREXO/issues/55).
 
 ## Problema abordado
@@ -35,7 +35,7 @@ El último comando **debe continuar denegando** una autorización de producción
 
 Los casos de prueba cubren enmascaramiento de correo, RUT y teléfono ficticios, preservación de texto inocuo, orden y roles permitidos, integridad del request original, rechazo de campos opcionales no soportados, rol tool, streaming, límites de tamaño, identificadores de modelo inválidos, fallos del detector con errores genéricos, contenido exacto observado por `httpx.MockTransport`, **cero invocaciones simuladas cuando se rechaza la solicitud**, y permanencia del HTTP 503 del endpoint público.
 
-**No afirmar cobertura ni número de tests aprobados hasta comprobar el CI del commit correspondiente.**
+**Evidencia ejecutada:** [CI del PR #72](https://github.com/andres-olguin/DANREXO/actions/runs/51496704291) y [CI de `main` posterior al merge](https://github.com/andres-olguin/DANREXO/actions/runs/51496869564) terminaron correctamente en Python 3.11, 3.13 y 3.14.4; la suite reportó **635 pruebas aprobadas por versión**. El [control Foundation del merge](https://github.com/andres-olguin/DANREXO/actions/runs/51496869588) también pasó. Son resultados de pruebas de laboratorio, no certificación ni autorización para producción.
 
 ## Lo que este hito NO resuelve
 
