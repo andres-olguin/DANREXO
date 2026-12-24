@@ -85,7 +85,7 @@ def test_order_and_roles_preserved_for_supported_messages():
 
 
 @pytest.mark.parametrize(
-    "request",
+    "chat_request",
     [
         make_request(stream=True),
         make_request(extra={}),
@@ -120,9 +120,9 @@ def test_order_and_roles_preserved_for_supported_messages():
         "aggregate-too-large",
     ],
 )
-def test_unsupported_requests_fail_closed_without_echoing_input(request):
+def test_unsupported_requests_fail_closed_without_echoing_input(chat_request):
     with pytest.raises(OutboundPayloadBlocked) as exc:
-        build_synthetic_outbound_payload(request)
+        build_synthetic_outbound_payload(chat_request)
     assert str(exc.value) == "Synthetic outbound payload blocked"
     assert "ana@example.invalid" not in str(exc.value)
 
