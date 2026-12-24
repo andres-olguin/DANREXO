@@ -1,6 +1,6 @@
 # Hito LAB — Política de egreso por tenant y verificación de credenciales ficticias
 
-**Fecha de ejecución:** 24/12/2026. **Estado:** desarrollo en rama, sujeto a CI y revisión antes de merge.  
+**Fecha de ejecución:** 24/12/2026. **Estado:** integrado a `main` mediante [PR #73](https://github.com/andres-olguin/DANREXO/pull/73), merge `0625a41acdc7a55ccb7812cb18fd56caa91a5959`; **solo laboratorio, no producción**.  
 **Alcance:** `backend/dlp/lab_tenant_policy.py`, `tests/test_lab_tenant_policy.py`.  
 **Dependencia integrada:** [constructor de payload del 23/12](HITO_P0_PAYLOAD_EGRESS_2026-12-23.md).  
 **Issues relacionados:** [#7](https://github.com/andres-olguin/DANREXO/issues/7), [#9](https://github.com/andres-olguin/DANREXO/issues/9), [#55](https://github.com/andres-olguin/DANREXO/issues/55), [#63](https://github.com/andres-olguin/DANREXO/issues/63).
@@ -55,7 +55,7 @@ python -m tools.foundation_doctor --require-production-ready
 
 Las pruebas examinan dos tenants ficticios, tokens incorrectos o ausentes, hints de tenant cruzados, políticas deshabilitadas, restricciones por modelo y cuotas, denegación si hay PII detectada, rechazo de streaming/roles tool/extras, errores del detector, integridad de entrada, objetos congelados, configuración duplicada/incorrecta y envío **manual** de bytes sanitizados a un `httpx.MockTransport`. Se espera HTTP 503 permanente del proxy público.
 
-**Resultados:** registrar aquí únicamente los números de pruebas y SHAs verificados por GitHub Actions. Un check verde prueba solo los escenarios cubiertos.
+**Resultados verificados:** [CI del PR #73](https://github.com/andres-olguin/DANREXO/actions/runs/51497546740): **677 pruebas aprobadas por versión** en Python 3.11, 3.13 y 3.14.4; [Foundation del PR](https://github.com/andres-olguin/DANREXO/actions/runs/51497546744) aprobado. [CI de `main` después del merge](https://github.com/andres-olguin/DANREXO/actions/runs/51497681118): **677 aprobadas por versión**; [Foundation de `main`](https://github.com/andres-olguin/DANREXO/actions/runs/51497681139) aprobado. No se efectuó un ensayo externo independiente, pentest ni validación productiva. Estos resultados prueban únicamente los escenarios cubiertos en laboratorio.
 
 ## Riesgos y límites que no cambian
 
